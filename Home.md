@@ -36,10 +36,11 @@ systemsettings kcm_kfaceauth
 ## Limited runtime report
 
 On 2026-10-05, a user reported that face authentication worked for both SDDM
-login and Plasma lock-screen unlock. The tested build/device, attempt counts,
-negative cases, and password-fallback behavior were not recorded. This is a
-smoke report only; experimental PAM remains unsupported and the full
-qualification remains open. See the [release qualification](https://github.com/loofiboss-bit/LoofiFaceID/blob/main/docs/RELEASE-QUALIFICATION-V5.2.md).
+login and Plasma lock-screen unlock on their everyday computer; no separate
+qualification machine is available. The tested build, attempt counts, negative
+cases, and password-fallback behavior were not recorded. This is a smoke report
+only; experimental PAM remains unsupported and the full qualification remains
+open. See the [release qualification](https://github.com/loofiboss-bit/LoofiFaceID/blob/main/docs/RELEASE-QUALIFICATION-V5.2.md).
 
 ## Documentation
 
