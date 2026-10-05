@@ -33,6 +33,14 @@ systemsettings kcm_kfaceauth
 - The historical v5.0.0 release claims have been withdrawn. Its tag and assets
   remain unchanged for provenance; see the [published correction](https://github.com/loofiboss-bit/LoofiFaceID/releases/tag/v5.0.0).
 
+## Limited runtime report
+
+On 2026-10-05, a user reported that face authentication worked for both SDDM
+login and Plasma lock-screen unlock. The tested build/device, attempt counts,
+negative cases, and password-fallback behavior were not recorded. This is a
+smoke report only; experimental PAM remains unsupported and the full
+qualification remains open. See the [release qualification](https://github.com/loofiboss-bit/LoofiFaceID/blob/main/docs/RELEASE-QUALIFICATION-V5.2.md).
+
 ## Documentation
 
 - [Project README](https://github.com/loofiboss-bit/LoofiFaceID/blob/main/README.md)
